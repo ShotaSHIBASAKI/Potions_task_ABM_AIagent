@@ -1,7 +1,6 @@
 # Agent-based model of the potion task with an idealised AI agent
 
-Code and results for an agent-based simulation of the potion task (Derex & Boyd 2016) extended with an AI agent.
-The simulation examines how the AI usage rate q, the recommendation policy and the social network structure affect cumulative cultural evolution, measured as whether and when agents reach crossover.
+This repository contains code and results for an agent-based simulation of the potion task extended with an AI agent (Furukawa and Shibasaki, submitted). The simulation examines how the AI usage rate q, the recommendation policy and the social network structure affect cumulative cultural evolution, measured as whether and when agents reach crossover.
 
 The code is a modified copy of the student's thesis code (`卒論_コードと結果/Code`); the original folder was not changed.
 The base model is the public code of Moser & Smaldino (2023) (CC0).
