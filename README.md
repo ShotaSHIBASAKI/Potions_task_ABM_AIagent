@@ -191,9 +191,7 @@ held = decode(df.loc[0, 'Holdings'])
 
 Python 3.13.3 with the packages in `requirements.txt` (mesa 0.8.9, networkx 3.7, numpy 2.5.5, pandas 3.1.2, pyyaml 6.0.5, tqdm 4.70.2).
 The student's environment was different (Python 3.14, numpy 2.4.4, networkx 3.6.1, pandas 3.0.2), but the q = 0 results agree with the original code.
-The notebooks need `matplotlib` and Jupyter (`ipykernel`, `nbconvert`), which are listed in `requirements.txt`. Register the kernel with `venv/bin/python -m ipykernel install --user --name abm_v2`.
+The notebooks need `matplotlib` and Jupyter (`ipykernel`, `nbconvert`), which are listed in `requirements.txt`.
 
-```bash
-python3.13 -m venv venv
 venv/bin/pip install -r requirements.txt
 ```
