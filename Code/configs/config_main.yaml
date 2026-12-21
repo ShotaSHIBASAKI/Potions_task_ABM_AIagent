@@ -1,0 +1,28 @@
+# Main simulation: idealised AI (accuracy 100%), 25 agents.
+# 8 networks x 7 values of q x 2 policies x 400 runs = 44,800 runs.
+# q is the probability that an agent consults the AI in one action (0 to 1).
+# prob_edge accepts numbers or fraction strings. Random graphs are redrawn until connected.
+
+experiment:
+  name: "ai_ideal_n400"
+  iterations: 400
+  max_steps: 1000
+  base_seed: 20261216
+  parallel: true
+  num_workers: null
+
+num_agents: 25
+q: [0, 0.1, 0.25, 0.5, 0.75, 0.9, 1]
+policy: ['A', 'B']
+
+networks:
+  - type: ring
+  - type: caveman
+    cliques: 5
+    clique_size: 5
+  - type: random
+    prob_edge: ["1/6", "1/3", "1/2", "2/3", "5/6", "1"]
+
+output:
+  directory: "../Results"
+  filename: null

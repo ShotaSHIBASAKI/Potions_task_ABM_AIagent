@@ -1,0 +1,25 @@
+# Small test configuration for checking that the code runs (not for analysis).
+
+experiment:
+  name: "test"
+  iterations: 5
+  max_steps: 1000
+  base_seed: 1
+  parallel: true
+  num_workers: null
+
+num_agents: 25
+q: [0, 0.5, 1]
+policy: ['A', 'B']
+
+networks:
+  - type: ring
+  - type: caveman
+    cliques: 5
+    clique_size: 5
+  - type: random
+    prob_edge: ["1/6", "1"]
+
+output:
+  directory: "../Results_test"
+  filename: "test.csv"
