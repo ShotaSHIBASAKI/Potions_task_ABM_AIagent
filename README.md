@@ -12,7 +12,6 @@ The base model is the public code of Moser & Smaldino (2023) (CC0).
 abm_v2/
 ├── README.md
 ├── requirements.txt          # Package versions used for the simulation
-├── venv/                     # Python 3.13 virtual environment
 └── Code/
     ├── Model.py              # The model
     ├── scripts/
